@@ -1,19 +1,19 @@
 **event**
-* id
-* date (year)
-* date range (year1, year2)
-* label
-* content id
+* id (integer)
+* date (year, integer)
+* content id (integer)
+* visible (optional, 1 or 0)
+* text
 
 **content**
-* id
-* title
-* image
+* id (integer)
+* title (string)
+* image (string)
 * text
 
 **ressource**
-* id
-* title 
+* id (integer)
+* title (string)
 * text
 
 
