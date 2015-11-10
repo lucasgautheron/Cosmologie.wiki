@@ -2,7 +2,7 @@
 * id (integer)
 * date (year, integer)
 * content id (integer)
-* visible (optional, 1 or 0)
+* visible (optional, 1 or 0, default=1)
 * text
 
 **content**
