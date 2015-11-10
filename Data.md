@@ -16,4 +16,6 @@
 * title (string)
 * text
 
+** Storage **
+XML file(s)
 
