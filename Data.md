@@ -14,6 +14,7 @@
 **ressource**
 * id (integer)
 * title (string)
+* linkwords
 * text
 
 ** Storage **
