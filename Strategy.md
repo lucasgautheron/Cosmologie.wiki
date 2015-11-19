@@ -22,6 +22,6 @@ For now the update is manual and requires to execute the following command :
     $ php compile.php
 
 Target cache generation strategy :
-* Automatic on dev env (inotifywait)
-* Manual on prod
+* Manual (local)
+* Git pull webhook triggered (server)
 
