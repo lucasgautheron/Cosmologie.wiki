@@ -1,3 +1,5 @@
+Storage : data/*.xml
+
 **event**
 * id (integer)
 * date (year, integer)
@@ -46,7 +48,9 @@ ressources.xml
         </ressource>
     </ressources>
 
-** references **
+**references**
+
+references.xml
 
     <references>
         <reference id="1" content-id="1">
