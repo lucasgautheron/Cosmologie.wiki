@@ -1,16 +1,16 @@
 Tags allowed in "text" fields : 
 
-* Paragraphs
+*Paragraphs*
     <p></p>
-* Italic
+*Italic*
     <i></i>
-* Bold
+*Bold*
     <b></b>
-* Figures
+*Figures*
     <figure src="image.jpg">Caption</figure>
-* Spoiler tags
+*Spoiler tags*
     <spoiler>Hidden text</spoiler>
-* Quotes
+*Quotes*
     <quote author="who" date="when">what</quote>
 
 Latex : 
