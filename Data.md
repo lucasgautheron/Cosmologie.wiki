@@ -18,6 +18,7 @@ events.xml
 * text
 
 contents.xml
+
     <contents>
         <content id="5">
             <title>Physique des particules</title>
@@ -46,6 +47,7 @@ ressources.xml
     </ressources>
 
 ** references **
+
     <references>
         <reference id="1" content-id="1">
             <title>Quantum Field Theory in a Nutshell</title>
