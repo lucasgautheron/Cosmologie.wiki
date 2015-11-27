@@ -4,7 +4,7 @@ Storage : data/*.xml
 * id (integer)
 * date (year, integer)
 * content id (integer)
-* visible (optional, 1 or 0, default=1)
+* hidden (optional, 1 or 0, default=0)
 * text
 
 events.xml 
