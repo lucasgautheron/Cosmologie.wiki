@@ -24,6 +24,10 @@ Tags allowed in "text" fields :
 
     <quote author="who" date="when">what</quote>
 
+**Notes**
+
+    <note>Hidden popup text</note>
+
 Latex : 
 * Inline: $$
 * Equation: \begin{equation} \end{equation}
