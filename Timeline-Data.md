@@ -15,6 +15,8 @@ events.xml
 
 **content**
 * id (integer)
+* ready (integer)
+* reviewed (integer)
 * title (string)
 * image (string)
 * text
@@ -22,7 +24,7 @@ events.xml
 contents.xml
 
     <contents>
-        <content id="5">
+        <content id="5" ready="1" reviewed="0">
             <title>Physique des particules</title>
             <image>modele_standard.jpg</image>
             <text>Le modèle standard...</text>
